@@ -1,69 +1,87 @@
-  <img height="160" width="1000" src="https://capsule-render.vercel.app/api?type=waving&height=150&color=039dfc&textBg=false&reversal=false">
-  
-<div align="center">
-  <img height="260" src="wallpaper.png"  />
-</div>
+<h1 align="center">Olá, eu sou o Gabriel Morozini 👋</h1>
 
-###
-
-<h1 align="left">Hello World! 👋🌍</h1>
-
-###
-
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Bitcount&weight=300&size=30&duration=3000&pause=3000&color=2AD256&width=1300&height=80&lines=Hello+World!;I'm+Gabriel+Morozini%2C+But+you+can+call+me+Morozini+or+G3;I+have+a+degree+in+Computer+Technician+for+the+Internet;I+am+studying+Systems+Analysis+and+Development;If+you+want%2C+contact+me!)
-
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Bitcount&weight=300&size=19&duration=700&pause=700&center=true&multiline=true&repeat=false&width=600&height=340&lines=%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A2%A0%E2%A0%92%E2%A2%A6%E2%A1%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80;%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A2%80%E2%A0%86%E2%A0%80%E2%A3%BF%E2%A1%87%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80;%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A2%80%E2%A0%9E%E2%A2%89%E2%A3%BD%E2%A1%BF%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80;%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A1%A0%E2%A0%8B%E2%A2%90%E2%A3%BE%E2%A3%B7%E2%A0%81%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80;%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A3%B0%E2%A0%A1%E2%A0%A4%E2%A3%AE%E2%A3%BF%E2%A3%B5%E2%A0%86%E2%A0%A0%E2%A0%A4%E2%A3%80%E2%A3%80%E2%A1%80%E2%A0%80%E2%A0%80;%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A1%B0%E2%A0%8F%E2%A0%80%E2%A0%90%E2%A2%BE%E2%A3%BD%E2%A3%9B%E2%A0%9F%E2%A0%9A%E2%A0%9B%E2%A0%93%E2%A0%92%E2%A0%88%E2%A0%B1%E2%A1%84;%E2%A0%80%E2%A3%80%E2%A3%80%E2%A3%A4%E2%A3%80%E2%A3%A4%E2%A3%84%E2%A0%A0%E2%A1%9C%E2%A0%83%E2%A0%80%E2%A2%80%E2%A3%80%E2%A3%BC%E2%A3%BF%E2%A3%BF%E2%A0%BF%E2%A2%A6%E2%A3%B6%E2%A3%B6%E2%A3%A6%E2%A3%BF%E2%A3%BF%E2%A1%9F;%E2%A3%BE%E2%A3%BF%E2%A3%BF%E2%A0%BB%E2%A2%BF%E2%A3%BF%E2%A1%87%E2%A0%80%E2%A2%AB%E2%A3%A3%E2%A1%B1%E2%A3%BE%E2%A1%BF%E2%A3%BF%E2%A3%BF%E2%A3%BF%E2%A3%86%E2%A3%84%E2%A2%80%E2%A2%89%E2%A1%89%E2%A3%A9%E2%A3%BF%E2%A0%80;%E2%A2%BB%E2%A2%BB%E2%A1%BF%E2%A1%8E%E2%A0%80%E2%A0%80%E2%A2%87%E2%A3%80%E2%A3%AC%E2%A3%B7%E2%A0%89%E2%A0%99%E2%A0%89%E2%A0%99%E2%A3%BB%E2%A3%BF%E2%A0%99%E2%A0%93%E2%A0%9B%E2%A0%BF%E2%A3%BF%E2%A3%BF%E2%A0%9F%E2%A0%80;%E2%A2%B8%E2%A3%84%E2%A0%88%E2%A2%A7%E2%A0%80%E2%A0%80%E2%A0%B8%E2%A1%80%E2%A2%80%E2%A3%BF%E2%A3%A4%E2%A3%80%E2%A0%80%E2%A0%80%E2%A3%BA%E2%A1%9F%E2%A0%BF%E2%A3%B6%E2%A2%A6%E2%A3%A6%E2%A3%A4%E2%A1%BF%E2%A0%80%E2%A0%80;%E2%A0%80%E2%A2%BB%E2%A3%B7%E2%A3%BC%E2%A1%84%E2%A0%80%E2%A0%80%E2%A2%B1%E2%A3%BF%E2%A1%BF%E2%A0%BF%E2%A0%BE%E2%A0%B7%E2%A3%B6%E2%A3%BF%E2%A3%B7%E2%A3%A6%E2%A3%8C%E2%A2%89%E2%A3%BB%E2%A0%8F%E2%A0%81%E2%A0%80%E2%A0%80;%E2%A0%80%E2%A0%80%E2%A2%A7%E2%A3%BF%E2%A3%B7%E2%A1%A4%E2%A0%92%E2%A0%93%E2%A0%81%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%89%E2%A0%89%E2%A0%8B%E2%A0%81%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80;%E2%A0%80%E2%A0%80%E2%A0%88%E2%A3%9A%E2%A1%BB%E2%A0%87%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80)
-
-###
-
-<p align="left">- 🔭 I'm doing some personal projects to strengthen my experience, but I'm also looking for job opportunities.<br><br>- 📚 I'm currently studying C++, Python and React and I'm doing some projects and challenges in my day to day life.<br><br>- 📞 Contact me and let's do some project together! ;)<br><br>- 📩 gabriel.morozini.ti@gmail.com<br><br>- 📩 g3hunterbugs@gmail.com </p>
-
-###
-
-<h2 align="left">🛠 Language and tools</h3>
-
-###
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original-wordmark.svg" height="40" alt="bootstrap logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/canva/canva-original.svg" height="40" alt="canva logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="40" alt="cplusplus logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="40" alt="figma logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="40" alt="github logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-plain.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original-wordmark.svg" height="40" alt="mysql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="40" alt="php logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original-wordmark.svg" height="40" alt="react logo"  />
-</div>
-
-###
-<br/>
-<h1 align="left">Redes Sociais 🌐</h1>
-
-###
-<div align="left">
-  <a href="https://www.linkedin.com/in/gabriel-morozini-2aa28b251/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=flat" height="25" alt="linkedin logo"  />
+<p align="center">
+  <a href="https://github.com/GabrielMorozini">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=0EA5E9&center=true&vCenter=true&width=600&lines=Desenvolvedor+Full+Stack+J%C3%BAnior;Laravel+%7C+Vue+%7C+React+%7C+Docker;Estudante+de+An%C3%A1lise+e+Desenvolvimento+de+Sistemas" alt="Typing SVG" />
   </a>
-  <a href="https://mail.google.com/mail/u/0/?pli=1#search/gabriel.morozini.ti%40gmail.com" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=flat" height="25" alt="gmail logo"  />
-  </a>
-</div>
+</p>
 
-<br/>
+<p align="center">
+  <a href="https://www.linkedin.com/in/SEU-PERFIL"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:gabriel.morozini.ti@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+  <a href="https://github.com/GabrielMorozini"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+</p>
 
-  <img height="160" width="1000" src="https://capsule-render.vercel.app/api?type=waving&height=150&color=039dfc&textBg=false&reversal=false&section=footer">
+---
+
+## 👨‍💻 Sobre mim
+
+Sou desenvolvedor web full stack em início de carreira, com foco em **APIs REST com Laravel** e **interfaces modernas com Vue 3 e React**. Gosto de construir projetos completos, do banco de dados ao deploy, e de organizar o ambiente com **Docker**.
+
+- 🎓 Cursando **Tecnologia em Análise e Desenvolvimento de Sistemas** (UNINTER, previsão 2027) e **Tecnologia em Sistemas para Internet** (UTFPR, previsão 2029)
+- 🏫 **Técnico em Informática para Internet** (concluído em 2024)
+- 🛠️ Experiência em **suporte técnico** na rede municipal de educação de Guarapuava (2023–2024)
+- 🌱 Estudando atualmente: **Vue**, **React**, **Laravel**, **Spring Boot**, **TypeScript**, **Python**, **Java**, **C++**, **Docker**, **Godot** e **GameMaker**
+- 💼 **Buscando minha primeira oportunidade como desenvolvedor**
+- 🤝 Aberto a colaborar em projetos: me chama!
+
+---
+
+## 🛠️ Tecnologias
+
+**Back-end**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=php,laravel,java,spring,python,mysql" alt="Back-end" />
+</p>
+
+**Front-end**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,vue,react,vite,bootstrap,sass" alt="Front-end" />
+</p>
+
+**Ferramentas e infraestrutura**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode,figma" alt="Ferramentas" />
+</p>
+
+---
+
+## 🚀 Projetos em destaque
+
+| Projeto | Descrição | Tecnologias |
+|---------|-----------|-------------|
+| [**Guildfy**](https://github.com/GabrielMorozini/Projeto-Final) | Rede social estilo Instagram com interface temática medieval/RPG | Laravel (API), Vue 3, MySQL |
+| [**Baozi Store**](https://github.com/GabrielMorozini/baozi-store) | API REST de loja de baozi, desenvolvida para a disciplina de Desenvolvimento Web Back-End | Java, Spring Boot |
+| [**Encurtador de URL**](https://github.com/GabrielMorozini/encurtador-url) | Encurtador de links com front e back separados, rodando em containers | Laravel, React, Docker Compose |
+| [**Undead Survival**](https://github.com/GabrielMorozini/undead-survival) | Jogo top-down de sobrevivência contra zumbis, com mapa procedural, lanterna com raycasting, IA dos zumbis, minimapa e sistema de tiro | Python, Pygame |
+| [**Sistema de Biblioteca**](https://github.com/GabrielMorozini/sistema-biblioteca) | Sistema de gerenciamento de biblioteca que roda no terminal | PHP (CLI) |
+
+> 📌 Veja todos os meus repositórios em [github.com/GabrielMorozini?tab=repositories](https://github.com/GabrielMorozini?tab=repositories)
+
+---
+
+## 📊 Estatísticas do GitHub
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=GabrielMorozini&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Estatísticas do GitHub" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GabrielMorozini&layout=compact&theme=tokyonight&hide_border=true" alt="Linguagens mais usadas" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=GabrielMorozini&theme=tokyonight&hide_border=true" alt="Sequência de contribuições" />
+</p>
+
+---
+
+## 📫 Contato
+
+- 📧 **E-mail:** [gabriel.morozini.ti@gmail.com](mailto:gabriel.morozini.ti@gmail.com)
+- 💼 **LinkedIn:** [linkedin.com/in/SEU-PERFIL](https://www.linkedin.com/in/SEU-PERFIL)
+- 🌐 **Portfólio:** [adicione o link aqui](https://SEU-PORTFOLIO)
+
+<p align="center">
+  <i>Obrigado por visitar meu perfil! ⭐ Se gostou de algum projeto, deixa uma estrela.</i>
+</p>

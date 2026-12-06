@@ -2,7 +2,7 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&height=150&color=timeGradient&section=header&reversal=false&textBg=false&fontSize=70&fontAlign=0&fontAlignY=0&rotate=0&strokeWidth=0&descSize=20&descAlign=50&descAlignY=60" width="100%" alt="" />
 </p>
 
-<h1 align="center">Olá, eu sou o Gabriel Morozini 👋</h1>
+<h1 align="center">Hi, I'm Gabriel Morozini 👋</h1>
 
 <p align="center">
   <a href="https://github.com/GabrielMorozini">
@@ -18,20 +18,20 @@
 
 ---
 
-## 👨‍💻 Sobre mim
+## 👨‍💻 About me
 
-Sou desenvolvedor web full stack em início de carreira, com foco em **APIs REST com Laravel** e **interfaces modernas com Vue 3 e React**. Gosto de construir projetos completos, do banco de dados ao deploy, e de organizar o ambiente com **Docker**.
+I'm an early-career full stack web developer focused on **REST APIs with Laravel** and **modern interfaces with Vue 3 and React**. I enjoy building complete projects, from the database to deployment, and organizing my environment with **Docker**.
 
-- 🎓 Cursando **Tecnologia em Análise e Desenvolvimento de Sistemas** (UNINTER, previsão 2027) e **Tecnologia em Sistemas para Internet** (UTFPR, previsão 2029)
-- 🏫 **Técnico em Informática para Internet** (concluído em 2024)
-- 🛠️ Experiência em **suporte técnico** na rede municipal de educação de Guarapuava (2023–2024)
-- 🌱 Estudando atualmente: **Vue**, **React**, **Laravel**, **Spring Boot**, **TypeScript**, **Python**, **Java**, **C++**, **Docker**, **Godot** e **GameMaker**
-- 💼 **Buscando minha primeira oportunidade como desenvolvedor**
-- 🤝 Aberto a colaborar em projetos: me chama!
+- 🎓 Studying **Systems Analysis and Development** (UNINTER, expected 2027) and **Internet Systems Technology** (UTFPR, expected 2029)
+- 🏫 **Technical course in Internet Computing** (completed in 2024)
+- 🛠️ Experience in **technical support** at the Guarapuava municipal education network (2023–2024)
+- 🌱 Currently learning: **Vue**, **React**, **Laravel**, **Spring Boot**, **TypeScript**, **Python**, **Java**, **C++**, **Docker**, **Godot** and **GameMaker**
+- 💼 **Looking for my first opportunity as a developer**
+- 🤝 Open to collaborating on projects: reach out!
 
 ---
 
-## 🛠️ Tecnologias
+## 🛠️ Tech stack
 
 **Back-end**
 
@@ -45,42 +45,42 @@ Sou desenvolvedor web full stack em início de carreira, com foco em **APIs REST
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,vue,react,vite,bootstrap,sass" alt="Front-end" />
 </p>
 
-**Ferramentas e infraestrutura**
+**Tools and infrastructure**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode,figma" alt="Ferramentas" />
+  <img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode,figma" alt="Tools" />
 </p>
 
 ---
 
-## 🚀 Projetos em destaque
+## 🚀 Featured projects
 
-| Projeto | Descrição | Tecnologias |
-|---------|-----------|-------------|
-| [**Baozi Store**](https://github.com/GabrielMorozini/baozi-store) | API REST de loja de baozi, desenvolvida para a disciplina de Desenvolvimento Web Back-End | Java, Spring Boot |
-| [**Encurtador de URL**](https://github.com/GabrielMorozini/encurtador-url) | Encurtador de links com front e back separados, rodando em containers | Laravel, React, Docker Compose |
-| [**Undead Survival**](https://github.com/GabrielMorozini/undead-survival) | Jogo top-down de sobrevivência contra zumbis, com mapa procedural, lanterna com raycasting, IA dos zumbis, minimapa e sistema de tiro | Python, Pygame |
-| [**Sistema de Biblioteca**](https://github.com/GabrielMorozini/sistema-biblioteca) | Sistema de gerenciamento de biblioteca que roda no terminal | PHP (CLI) |
+| Project | Description | Technologies |
+|---------|-------------|--------------|
+| [**Baozi Store**](https://github.com/GabrielMorozini/baozi-store) | REST API for a baozi store, built for the Back-End Web Development course | Java, Spring Boot |
+| [**URL Shortener**](https://github.com/GabrielMorozini/encurtador-url) | Link shortener with separate front end and back end, running in containers | Laravel, React, Docker Compose |
+| [**Undead Survival**](https://github.com/GabrielMorozini/undead-survival) | Top-down zombie survival game with procedural map generation, raycasting flashlight, zombie AI, minimap and shooting system | Python, Pygame |
+| [**Library System**](https://github.com/GabrielMorozini/sistema-biblioteca) | Library management system that runs in the terminal | PHP (CLI) |
 
-> 📌 Veja todos os meus repositórios em [github.com/GabrielMorozini?tab=repositories](https://github.com/GabrielMorozini?tab=repositories)
+> 📌 Check out all my repositories at [github.com/GabrielMorozini?tab=repositories](https://github.com/GabrielMorozini?tab=repositories)
 
 ---
 
-## 📊 Estatísticas do GitHub
+## 📊 GitHub stats
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=GabrielMorozini&theme=tokyonight&hide_border=true" alt="Sequência de contribuições" />
+  <img src="https://streak-stats.demolab.com?user=GabrielMorozini&theme=tokyonight&hide_border=true" alt="Contribution streak" />
 </p>
 
 ---
 
-## 📫 Contato
+## 📫 Contact
 
-- 📧 **E-mail:** [gabriel.morozini.ti@gmail.com](mailto:gabriel.morozini.ti@gmail.com)
+- 📧 **Email:** [gabriel.morozini.ti@gmail.com](mailto:gabriel.morozini.ti@gmail.com)
 - 💼 **LinkedIn:** [linkedin.com/in/SEU-PERFIL](https://www.linkedin.com/in/SEU-PERFIL)
 
 <p align="center">
-  <i>Obrigado por visitar meu perfil! ⭐ Se gostou de algum projeto, deixa uma estrela.</i>
+  <i>Thanks for visiting my profile! ⭐ If you liked any of my projects, leave a star.</i>
 </p>
 
 <p align="center">

@@ -1,3 +1,5 @@
+https://capsule-render.vercel.app/api?type=waving&height=150&color=timeGradient&section=header&reversal=false&textBg=false&fontSize=70&fontAlign=0&fontAlignY=0&rotate=0&strokeWidth=0&descSize=20&descAlign=50&descAlignY=60
+
 <h1 align="center">Olá, eu sou o Gabriel Morozini 👋</h1>
 
 <p align="center">
@@ -53,7 +55,6 @@ Sou desenvolvedor web full stack em início de carreira, com foco em **APIs REST
 
 | Projeto | Descrição | Tecnologias |
 |---------|-----------|-------------|
-| [**Guildfy**](https://github.com/GabrielMorozini/Projeto-Final) | Rede social estilo Instagram com interface temática medieval/RPG | Laravel (API), Vue 3, MySQL |
 | [**Baozi Store**](https://github.com/GabrielMorozini/baozi-store) | API REST de loja de baozi, desenvolvida para a disciplina de Desenvolvimento Web Back-End | Java, Spring Boot |
 | [**Encurtador de URL**](https://github.com/GabrielMorozini/encurtador-url) | Encurtador de links com front e back separados, rodando em containers | Laravel, React, Docker Compose |
 | [**Undead Survival**](https://github.com/GabrielMorozini/undead-survival) | Jogo top-down de sobrevivência contra zumbis, com mapa procedural, lanterna com raycasting, IA dos zumbis, minimapa e sistema de tiro | Python, Pygame |
@@ -80,8 +81,9 @@ Sou desenvolvedor web full stack em início de carreira, com foco em **APIs REST
 
 - 📧 **E-mail:** [gabriel.morozini.ti@gmail.com](mailto:gabriel.morozini.ti@gmail.com)
 - 💼 **LinkedIn:** [linkedin.com/in/SEU-PERFIL](https://www.linkedin.com/in/SEU-PERFIL)
-- 🌐 **Portfólio:** [adicione o link aqui](https://SEU-PORTFOLIO)
 
 <p align="center">
   <i>Obrigado por visitar meu perfil! ⭐ Se gostou de algum projeto, deixa uma estrela.</i>
 </p>
+
+https://capsule-render.vercel.app/api?type=waving&height=150&color=timeGradient&section=footer&reversal=false&textBg=false&fontSize=70&fontAlign=0&fontAlignY=0&rotate=0&strokeWidth=0&descSize=20&descAlign=50&descAlignY=60

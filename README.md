@@ -77,7 +77,7 @@ I'm an early-career full stack web developer focused on **REST APIs with Laravel
 ## 📫 Contact
 
 - 📧 **Email:** [gabriel.morozini.ti@gmail.com](mailto:gabriel.morozini.ti@gmail.com)
-- 💼 **LinkedIn:** [linkedin.com/in/SEU-PERFIL](https://www.linkedin.com/in/SEU-PERFIL)
+- 💼 **LinkedIn:** [linkedin.com/in/SEU-PERFIL](https://www.linkedin.com/in/gabriel-morozini-2aa28b251/)
 
 <p align="center">
   <i>Thanks for visiting my profile! ⭐ If you liked any of my projects, leave a star.</i>

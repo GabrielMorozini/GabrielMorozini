@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://github.com/GabrielMorozini">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=0EA5E9&center=true&vCenter=true&width=600&lines=Desenvolvedor+Full+Stack+J%C3%BAnior;Laravel+%7C+Vue+%7C+React+%7C+Docker;Estudante+de+An%C3%A1lise+e+Desenvolvimento+de+Sistemas" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=0EA5E9&center=true&vCenter=true&width=750&height=40&lines=Desenvolvedor+Full+Stack+J%C3%BAnior;Laravel+%7C+Vue+%7C+React+%7C+Docker;Estudante+de+An%C3%A1lise+e+Desenvolvimento+de+Sistemas" alt="Typing SVG" />
   </a>
 </p>
 

@@ -1,4 +1,6 @@
-https://capsule-render.vercel.app/api?type=waving&height=150&color=timeGradient&section=header&reversal=false&textBg=false&fontSize=70&fontAlign=0&fontAlignY=0&rotate=0&strokeWidth=0&descSize=20&descAlign=50&descAlignY=60
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=150&color=timeGradient&section=header&reversal=false&textBg=false&fontSize=70&fontAlign=0&fontAlignY=0&rotate=0&strokeWidth=0&descSize=20&descAlign=50&descAlignY=60" width="100%" alt="" />
+</p>
 
 <h1 align="center">Olá, eu sou o Gabriel Morozini 👋</h1>
 
@@ -67,11 +69,6 @@ Sou desenvolvedor web full stack em início de carreira, com foco em **APIs REST
 ## 📊 Estatísticas do GitHub
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=GabrielMorozini&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Estatísticas do GitHub" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GabrielMorozini&layout=compact&theme=tokyonight&hide_border=true" alt="Linguagens mais usadas" />
-</p>
-
-<p align="center">
   <img src="https://streak-stats.demolab.com?user=GabrielMorozini&theme=tokyonight&hide_border=true" alt="Sequência de contribuições" />
 </p>
 
@@ -86,4 +83,6 @@ Sou desenvolvedor web full stack em início de carreira, com foco em **APIs REST
   <i>Obrigado por visitar meu perfil! ⭐ Se gostou de algum projeto, deixa uma estrela.</i>
 </p>
 
-https://capsule-render.vercel.app/api?type=waving&height=150&color=timeGradient&section=footer&reversal=false&textBg=false&fontSize=70&fontAlign=0&fontAlignY=0&rotate=0&strokeWidth=0&descSize=20&descAlign=50&descAlignY=60
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=150&color=timeGradient&section=footer&reversal=false&textBg=false&fontSize=70&fontAlign=0&fontAlignY=0&rotate=0&strokeWidth=0&descSize=20&descAlign=50&descAlignY=60" width="100%" alt="" />
+</p>
